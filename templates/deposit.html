@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Deposit Cash</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>Cash Deposit</h2>
+
+        {% if error %}
+            <p class="error">{{ error }}</p>
+        {% endif %}
+
+        {% if success %}
+            <p class="success">{{ success }}</p>
+        {% endif %}
+
+        <form method="post">
+            <input type="number" name="amount" placeholder="Enter amount" required>
+            <button type="submit">Deposit</button>
+        </form>
+
+        <a href="/dashboard">⬅ Back to Dashboard</a>
+    </div>
+</body>
+</html>
